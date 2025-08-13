@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Automation Dashboard</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🚀 Automation Hub Dashboard</h1>
+
+    <div class="button-group">
+      <button onclick="trigger('facebook_instagram')">📘 Facebook + Instagram</button>
+      <button onclick="trigger('linkedin')">💼 LinkedIn Analytics</button>
+      <button onclick="trigger('telegram')">📲 Telegram Bot</button>
+      <button onclick="trigger('whatsapp')">🟢 WhatsApp Message</button>
+      <button onclick="trigger('email')">📧 Send Email</button>
+      <button onclick="trigger('facebook_ads')">📊 Facebook Ads Insight</button>
+    </div>
+
+    <div id="output" class="output"></div>
+  </div>
+
+  <script>
+    function trigger(platform) {
+      const output = document.getElementById('output');
+      output.innerHTML = `⏳ Triggering ${platform}...`;
+
+      fetch(`/api/run/${platform}`)
+        .then(res => res.json())
+        .then(data => {
+          output.innerHTML = `<pre>${JSON.stringify(data, null, 2)}</pre>`;
+        })
+        .catch(err => {
+          output.innerHTML = `<span style="color: red;">❌ ${err}</span>`;
+        });
+    }
+  </script>
+</body>
+</html>

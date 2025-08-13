@@ -1,0 +1,8 @@
+flask
+flask-cors
+requests
+pyyaml
+gspread
+oauth2client
+facebook-business
+email-validator

@@ -1,0 +1,4 @@
+1. For  Whatsapp , Telegram access google sheets and send msg to each no and record nos which were already sent messages.
+2. Create UI to send message on all platforms and create posts on all platforms. 
+3. Dashboard to visualize google analytics , google ads , utm links , instagram ads , facebook ads , linkedin ads. - Ankit 
+Sagar - Documentation , Scraping.

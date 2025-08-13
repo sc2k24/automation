@@ -1,0 +1,12 @@
+FACEBOOK LONG LIVED TOKEN GENERATION STEPS :
+
+https://developers.facebook.com/tools/explorer/754262383611170/
+
+https://developers.facebook.com/tools/explorer?method=GET&path=https%3A%2F%2Fgraph.facebook.com%2Fv18.0%2Foauth%2Faccess_token%3F%20grant_type%3Dfb_exchange_token%26%20client_id%3D754262383611170%26%20client_secret%3De748c3b9a4a5f7471980a489927f4a09%26%20fb_exchange_token%3DEAAKtZC2VxTSIBPPMZAagbpH1SaYdG4a9gJzeeZC9tz5vxmvZAhJn5BeXEoC7UhEz3ZA7k1jZAyYYnAqpAIpsyJVXJ86KKH5uTFI0hzZBOv54JUZAL8r7vProoQEKpfBGbli9rZAmTN5Y5TCW3BsJN5WKHxGjQ2UfH6I1GwNOyGTvaR2LZArzPZBt67Q2qYGppVhZBPjzGzv6TUj9r3IZABn9l3Vf7r7BCiD2qO5tJJ0wc&version=v23.0
+
+https://developers.facebook.com/apps/754262383611170/settings/basic/?business_id=674760905393828
+
+after that :
+curl -X GET "https://graph.facebook.com/v18.0/me/accounts?access_token=EAAKtZC2VxTSIBPNKZCUsy3cLdpbSpOiQAGzeJuTeJZCE1ZAKHNE9v4dgsknBZBe7rwJMNjknO3owXNWxQrNykMtZAWqmUZCkkJquqkpHCGYrrkiYIJRaioglZAXXZCFSgpKxE96u5MDDKxDgnTvQk5EVHSGKqnfkg0IewnXqkBBAbW2dZBr9djlMiiAqKHwrWk"
+
+to get required things to add in yaml

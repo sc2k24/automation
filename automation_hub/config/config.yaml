@@ -1,0 +1,53 @@
+# General Email Config
+email:
+  from: "support@skillxr.in"
+  password: "Qwedcxzas@08"
+  smtp_host: "smtp.hostinger.com"
+  smtp_port: 465
+  from_name: "SkillXR"
+
+# Google Sheet Config
+google_sheet:
+  url: "https://docs.google.com/spreadsheets/d/your_sheet_id/edit#gid=0"
+
+# Facebook & Instagram Posting
+facebook_instagram:
+  access_token: "EAAKtZC2VxTSIBPDUFmZBqJsgtrQby2rfE0g0lbdimt503zQZAVI2ZCybJETp3B6gn6c8ZCkmA5ZBbWmUrEnBhssyVsTVUrx2rhTvRMTJpow76HktQIjy8M6ZAAd3Qq80ptRZBZCRGe9bBZAFdzizMlzojnub56YaQkUifKZBOQASYclkiSDGZCf3jbq6LZAaPLAIaHV0n7AXUrZB6V"
+  page_id: "700388596485841"
+  ig_user_id: "YOUR_INSTAGRAM_USER_ID"
+  image_url: "https://images.business.com/app/uploads/2011/06/12131215/Leadership-Skills-1024x636.png"
+
+
+# LinkedIn Analytics
+# LinkedIn Analytics & OAuth
+linkedin:
+  client_id: "86tgzwim8fzp5w"
+  client_secret: "WPL_AP1.aOe9c2WEZYM9J0II.ijkQ8g=="
+  redirect_url: "http://localhost:8000/callback"
+  access_token: "AQU6Wdu6emQ5n2byAdbmCu7D4zzRQote4tUhkl9H8aSl-RFK3I2-EH3KrkdjNtbc9Gg02wFSQv639khiBZS3v3Fykn_xFNv-r8CmwAba4KHUUVxARkluu7fYcU3QJw5VlIyZ_5_vmH7kw3Ql8YVCBQsbHrqmkcbYCv62-F8w0HeJFr6wwIeGWkEN1XwFup8QT0g7pXx2V8KhvFOteyrB7J2NiCxLBYsgfAlud-wX8rRWknIUvsFeFGomxRnNOJT3HLV6Pb-HSwG8-EsnTPWv3JTmkZuKfGjP2IVzJpMrwCqL7QIP1vy5TEWlw06P8ClF5D9h-umna4dT6IbDfhGBbdeTkrrftw"
+  refresh_token: "AQXq-kScsU07mwJZQauQhSDJtRHsDCYsUj_PcFv_ABxbptn1dYYKNA5f1RkIgT96cWkjcPZhabfBCfygJ2MiuDAmPt0a56-zY81-EHZ7sYDyVGxAP8prgaGyQR86RNrvjFpUQcNxmEQYLi0slKnbE0FPETz9FXs76szpwAIvSOGSlKZuV2NuvOiBKc_WzV86dJav8Sc9erHQgvdR0FgsLssZl0nVO6YShq4496j4iV0FXVG6kkEz4YO7Kefp3axi3YsEVsLQ9Dsesbm1A2VhwTHX8p2I7sxhJVRciAPa8KLQFl58TNLa8LtYzAR6OB8q4pd0GYMDGhfjtOxLtNwRqp0zfpZD5A"
+  account_urn: "urn:li:sponsoredAccount:1000"
+  ad_account_id: 1000
+  org_urn: "urn:li:organization:107786406"
+  org_id: 107786406
+  person_urn: "urn:li:person:8sCIpjA8zq"
+  person_id: "8sCIpjA8zq"
+
+
+# Facebook Ads
+facebook_ads:
+  app_id: "your_facebook_app_id"
+  app_secret: "your_facebook_app_secret"
+  access_token: "your_facebook_graph_api_token"
+  ad_account_id: "act_123456789012345"
+
+# Telegram
+telegram:
+  bot_token: "your_telegram_bot_token"
+  chat_id: "your_telegram_chat_id"
+
+# WhatsApp Business API
+whatsapp:
+  token: "your_whatsapp_access_token"
+  phone_number_id: "your_whatsapp_phone_id"
+  to: "recipient_phone_number_with_country_code"
